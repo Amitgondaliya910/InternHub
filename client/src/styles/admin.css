@@ -1,0 +1,37 @@
+/* Admin Specific Styles */
+
+/* Sidebar styling */
+.admin-sidebar {
+  width: 260px;
+  height: calc(100vh - 72px);
+  position: sticky;
+  top: 72px;
+}
+
+.admin-sidebar .btn {
+  font-size: 0.95rem;
+}
+
+.admin-sidebar .hover-bg-light:hover {
+  background-color: #f8f9fa !important;
+}
+
+.admin-sidebar .hover-bg-danger-light:hover {
+  background-color: #fee2e2 !important;
+  color: #dc2626 !important;
+}
+
+/* Dashboard Cards */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05) !important;
+}
+
+/* Custom Table borders for Admin Panel */
+.border-transparent th, .border-transparent td {
+  border-color: transparent !important;
+}
